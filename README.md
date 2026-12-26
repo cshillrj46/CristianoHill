@@ -45,7 +45,7 @@ I code with AI assistants. I define the problem, the requirements and the securi
 
 Open to opportunities in Spain, the rest of Europe and the United States.
 
-[LinkedIn](https://www.linkedin.com/in/cristiano-hill-cybersecurity/) | cristianohill35@gmail.com
+[LinkedIn](https://www.linkedin.com/in/cristiano-hill-3a5761458/) | cristianohill35@gmail.com
 
 My institutional work is confidential, so its code and data are not published here.
 

@@ -3,7 +3,7 @@
 **Geospatial intelligence, digital investigation and secure software**
 Rio de Janeiro, Brazil
 
-[Español](#español)
+[Portfolio](https://claude.ai/artifact/Gnb6ULVHtH8zGbA3TFYGKj) | [Español](#español)
 
 I have 24 years of experience in law enforcement and a background in law and cyber defence. I work with location data: geocoding, territorial analysis and the systems that make scattered records usable in an investigation.
 
@@ -45,7 +45,7 @@ I code with AI assistants. I define the problem, the requirements and the securi
 
 Open to opportunities in Spain, the rest of Europe and the United States.
 
-[LinkedIn](https://www.linkedin.com/in/cristiano-hill-3a5761458/) | cristianohill35@gmail.com
+[Portfolio](https://claude.ai/artifact/Gnb6ULVHtH8zGbA3TFYGKj) | [LinkedIn](https://www.linkedin.com/in/cristiano-hill-3a5761458/) | cristianohill35@gmail.com
 
 My institutional work is confidential, so its code and data are not published here.
 
@@ -78,4 +78,4 @@ Programo con asistentes de inteligencia artificial. Yo defino el problema, los r
 
 **Idiomas:** portugués (lengua materna), español (B2), inglés (B2)
 
-Abierto a oportunidades en España, el resto de Europa y Estados Unidos. Mi trabajo institucional es confidencial, por lo que su código y sus datos no se publican aquí.
+Abierto a oportunidades en España, el resto de Europa y Estados Unidos. [Portafolio](https://claude.ai/artifact/Gnb6ULVHtH8zGbA3TFYGKj). Mi trabajo institucional es confidencial, por lo que su código y sus datos no se publican aquí.

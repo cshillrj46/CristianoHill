@@ -7,6 +7,15 @@ Rio de Janeiro, Brazil
 
 I have 24 years of experience in law enforcement and a background in law and cyber defence. I work with location data: geocoding, territorial analysis and the systems that make scattered records usable in an investigation.
 
+## Law enforcement work
+
+- **GeoDrone.** Led development of a self-hosted platform that receives telemetry, video and photos from DJI drones and locates points in the video on the ground. Tested in real flight; institutional deployment is pending.
+- **Geointelligence coordinator, October 2023 to January 2026.** Support role for analysts from other intelligence units, with no direct reports:
+  - Updated map of sensitive areas across the state of Rio de Janeiro, covering communities and organised crime presence
+  - Cross-analysis of that map with other data, such as scrapyards and heat maps of strategic crime indicators
+  - Started the study of barricades in communities, based on anonymous tip-offs. The data was passed to the state's Public Security Institute (ISP)
+  - Analysis of the territorial expansion of drug trafficking groups and militias based on those data
+
 ## Current project: SIS-VANT
 
 [SIS-VANT](https://www.sis-vant.com/) is my own product, an operations centre for DJI Enterprise drones aimed at public bodies. It brings live position, video and telemetry together with mission replay, evidence integrity checks (SHA-256) and an audit trail, and it connects to QGIS and ArcGIS.
@@ -47,6 +56,15 @@ My institutional work is confidential, so its code and data are not published he
 **Inteligencia geoespacial, investigación digital y software seguro**
 
 Tengo 24 años de experiencia policial y formación en Derecho y en ciberdefensa. Trabajo con datos de localización: geocodificación, análisis territorial y los sistemas que permiten usar registros dispersos en una investigación.
+
+### Trabajo policial
+
+- **GeoDrone.** Dirigí el desarrollo de una plataforma propia que recibe telemetría, vídeo y fotos de drones DJI y sitúa en el terreno los puntos del vídeo. Probada en vuelo real; el despliegue institucional está pendiente.
+- **Coordinador de geointeligencia, octubre de 2023 a enero de 2026.** Función de apoyo a analistas de otras unidades de inteligencia, sin equipo directo a cargo:
+  - Mapa actualizado de las áreas sensibles del estado de Río de Janeiro, con comunidades y presencia del crimen organizado
+  - Cruce de ese mapa con otros datos, como desguaces y mapas de calor de indicadores estratégicos de criminalidad
+  - Inicio del estudio sobre barricadas en comunidades, a partir de denuncias anónimas. Los datos se enviaron al Instituto de Seguridad Pública (ISP) del estado
+  - Análisis de la expansión territorial del narcotráfico y las milicias a partir de esos datos
 
 ### Proyecto actual: SIS-VANT
 
